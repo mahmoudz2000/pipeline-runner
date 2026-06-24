@@ -1,0 +1,11 @@
+name: sample-pipeline
+stages:
+  - name: build
+    command: "echo Building project..."
+    retries: 1
+  - name: test
+    command: "pytest tests/"
+    retries: 2
+  - name: deploy
+    command: "echo Deploying to staging..."
+    retries: 0
